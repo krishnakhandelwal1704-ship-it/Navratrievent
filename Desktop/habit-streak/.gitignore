@@ -1,0 +1,9 @@
+node_modules/
+.env
+habitstreak.db
+habitstreak.db-shm
+habitstreak.db-wal
+*.png
+*.jpg
+*.jpeg
+*.webp
